@@ -1,0 +1,9 @@
+{
+  "name": "ghost-shooter-online",
+  "version": "1.0.0",
+  "description": "Signaling + matchmaking server for Ghost Shooter online rooms (no dependencies)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node selftest.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}
